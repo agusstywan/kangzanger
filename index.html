@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warung Sunda Kang Zanger Bokashi Farm — Sewa Venue & Ruang Acara di Denpasar</title>
+  <meta name="description" content="Ruang kumpul dan venue acara bernuansa asri di Denpasar Timur untuk arisan, reuni, bazar komunitas, hingga intimate celebration." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FBF9F5',
+            stoneLight: '#F3EFE8',
+            olive: '#263228',
+            oliveDark: '#1C251D',
+            bronze: '#9A6B4C',
+            hairline: '#E5DFD3',
+            ink: '#2A2A28',
+            muted: '#66635B'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FBF9F5;
+      color: #2A2A28;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+    .faq-item.active .faq-content {
+      max-height: 300px;
+    }
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+  </style>
+
+  <style>
+    :root { color-scheme: light; }
+    html { scroll-padding-top: 92px; }
+    body { letter-spacing: -0.012em; }
+    a, button, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid #9A6B4C; outline-offset: 3px;
+    }
+    header { box-shadow: 0 4px 18px rgba(38,50,40,.035); }
+    .hero-photo { position: relative; height: clamp(230px, 31vw, 360px); }
+    .hero-photo img { transition: transform .8s ease; }
+    .hero-photo:hover img { transform: scale(1.025); }
+    .hero-photo-caption {
+      position: absolute; left: 16px; bottom: 16px;
+      padding: 9px 12px; color: #fff; background: rgba(28,37,29,.72);
+      font-size: 9px; letter-spacing: .16em; text-transform: uppercase;
+      backdrop-filter: blur(8px);
+    }
+    .hero-photo.image-fallback { background: linear-gradient(135deg,#d9dfd2,#aebba8); }
+    .hero-photo.image-fallback::after { content: "BOKASHI FARM · DENPASAR"; position:absolute; inset:0; display:grid; place-items:center; color:#263228; font: 600 12px 'Plus Jakarta Sans'; letter-spacing:.2em; }
+    .event-photo { height: 190px; overflow: hidden; margin: -2rem -2rem 1.8rem; background: #e9e5dc; }
+    .event-photo img { width:100%; height:100%; object-fit:cover; transition:transform .6s ease; }
+    article:hover .event-photo img { transform:scale(1.035); }
+    #acara article { padding-top: 2rem; transition: transform .25s ease, box-shadow .25s ease; }
+    #acara article:hover { transform: translateY(-4px); box-shadow: 0 16px 38px rgba(38,50,40,.07); }
+    #fasilitas h3::before { content:""; display:inline-block; width:18px; height:1px; margin:0 10px 4px 0; background:#9A6B4C; }
+    #reservasi form { box-shadow: 0 14px 40px rgba(38,50,40,.045); }
+    #reservasi input, #reservasi select, #reservasi textarea { transition:border-color .2s, box-shadow .2s; }
+    #reservasi input:focus, #reservasi select:focus, #reservasi textarea:focus { border-color:#263228; box-shadow:0 0 0 3px rgba(38,50,40,.07); }
+    .faq-item { transition:background .2s; }
+    .faq-item.active { background:rgba(255,255,255,.55); padding-left:12px; padding-right:12px; }
+    .faq-content { max-height:0; overflow:hidden; transition:max-height .35s ease; }
+    .faq-item.active .faq-content { max-height:320px; }
+    .faq-item.active .faq-icon { transform:rotate(45deg); }
+    .mobile-menu-link { padding: 5px 0; }
+    footer { background:#f1eee7; }
+    @media (max-width: 767px) {
+      .hero-photo { height:250px; }
+      #acara article { padding:1.5rem; }
+      .event-photo { margin:-1.5rem -1.5rem 1.5rem; height:175px; }
+      section { scroll-margin-top:82px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; }
+    }
+  </style>
+
+</head>
+<body class="antialiased selection:bg-olive selection:text-alabaster">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-alabaster/95 backdrop-blur-sm border-b border-hairline">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#top" class="flex flex-col">
+        <span class="font-editorial text-2xl font-medium tracking-wide text-olive leading-none">Kang Zanger</span>
+        <span class="text-[10px] uppercase tracking-[0.22em] text-muted mt-1">Bokashi Farm &amp; Venue</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-[0.16em] text-ink">
+        <a href="#acara" class="hover:text-bronze transition-colors">Jenis Acara</a>
+        <a href="#fasilitas" class="hover:text-bronze transition-colors">Fasilitas</a>
+        <a href="#faq" class="hover:text-bronze transition-colors">FAQ</a>
+        <a href="#reservasi" class="px-5 py-2.5 bg-olive text-alabaster hover:bg-oliveDark transition-colors rounded-[2px]">Cek Jadwal</a>
+      </nav>
+      <div class="flex items-center gap-2 md:hidden">
+        <a href="#reservasi" class="px-4 py-2 bg-olive text-alabaster text-[11px] uppercase tracking-[0.14em] rounded-[2px]">Reservasi</a>
+        <button id="mobileMenuButton" type="button" aria-label="Buka menu" aria-expanded="false" class="w-10 h-10 border border-hairline text-olive rounded-[2px] text-lg">☰</button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-hairline bg-alabaster px-6 py-4">
+      <nav class="flex flex-col gap-4 text-xs uppercase tracking-[0.14em] text-olive">
+        <a href="#acara" class="mobile-menu-link">Jenis Acara</a>
+        <a href="#fasilitas" class="mobile-menu-link">Fasilitas</a>
+        <a href="#faq" class="mobile-menu-link">FAQ</a>
+        <a href="#reservasi" class="mobile-menu-link">Reservasi</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="border-b border-hairline">
+    <div class="max-w-6xl mx-auto px-6 py-20 md:py-28 grid md:grid-cols-12 gap-12 items-center">
+      <div class="md:col-span-7">
+        <p class="text-[11px] uppercase tracking-[0.22em] text-bronze mb-5">Denpasar Timur, Bali &mdash; Outdoor &amp; Farm Space</p>
+        <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[58px] leading-[1.08] font-medium text-olive mb-6">
+          Ruang Kumpul &amp; Acara Bernuansa Asri di Tengah Kota
+        </h1>
+        <p class="text-base sm:text-lg text-muted font-light leading-relaxed max-w-xl mb-10">
+          Warung Sunda Kang Zanger Bokashi Farm menghadirkan suasana kebun yang tenang, santai, dan hangat untuk arisan, reuni, bazar komunitas, hingga <em class="font-editorial text-xl text-ink">intimate celebration</em>.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#reservasi" class="inline-flex items-center justify-center px-7 py-3.5 bg-olive text-alabaster text-xs uppercase tracking-[0.16em] hover:bg-oliveDark transition-colors rounded-[2px]">
+            Cek Ketersediaan Tanggal
+          </a>
+          <a href="#acara" class="inline-flex items-center justify-center px-7 py-3.5 border border-hairline bg-white text-olive text-xs uppercase tracking-[0.16em] hover:border-olive transition-colors rounded-[2px]">
+            Lihat Jenis Acara
+          </a>
+        </div>
+      </div>
+
+      <div class="md:col-span-5 space-y-4">
+        <div class="hero-photo overflow-hidden border border-hairline bg-stoneLight">
+          <img src="https://images.unsplash.com/photo-1449158743715-0a90adaa1e3d?auto=format&fit=crop&w=1200&q=85"
+               alt="Suasana ruang terbuka hijau dengan pepohonan dan area berkumpul"
+               class="w-full h-full object-cover" loading="eager"
+               onerror="this.parentElement.classList.add('image-fallback')" />
+          <span class="hero-photo-caption">A slower pace. A warmer gathering.</span>
+        </div>
+        <div class="bg-white border border-hairline p-6 sm:p-7 rounded-[2px]">
+          <p class="text-[11px] uppercase tracking-[0.2em] text-muted pb-4 border-b border-hairline mb-6">Ringkasan Lokasi</p>
+          <dl class="space-y-5 text-sm">
+            <div>
+              <dt class="text-[11px] uppercase tracking-[0.14em] text-muted mb-1">Alamat</dt>
+              <dd class="text-ink leading-relaxed">Jl. Waribang No.27X, Kesiman, Kec. Denpasar Tim., Kota Denpasar, Bali 80237</dd>
+            </div>
+            <div class="grid grid-cols-2 gap-4 pt-4 border-t border-hairline">
+              <div>
+                <dt class="text-[11px] uppercase tracking-[0.14em] text-muted mb-1">Jam Operasional</dt>
+                <dd class="text-ink font-medium">10.00 &ndash; 19.00 WITA</dd>
+                <dd class="text-xs text-muted mt-0.5">Senin &ndash; Minggu</dd>
+              </div>
+              <div>
+                <dt class="text-[11px] uppercase tracking-[0.14em] text-muted mb-1">Penilaian Tamu</dt>
+                <dd class="text-ink font-medium">4,4 / 5,0</dd>
+                <dd class="text-xs text-muted mt-0.5">351 ulasan Google</dd>
+              </div>
+            </div>
+            <div class="pt-4 border-t border-hairline">
+              <dt class="text-[11px] uppercase tracking-[0.14em] text-muted mb-1">Kontak &amp; Reservasi</dt>
+              <dd class="text-olive font-medium">0812-3966-2495 (WhatsApp / Telepon)</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Event Categories -->
+  <section id="acara" class="py-20 md:py-24 border-b border-hairline bg-stoneLight/50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-2xl mb-14">
+        <p class="text-[11px] uppercase tracking-[0.2em] text-bronze mb-3">Pilihan Acara</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-olive font-medium mb-4">Dirancang untuk Momen Kebersamaan yang Hangat</h2>
+        <p class="text-sm sm:text-base text-muted font-light leading-relaxed">
+          Berbasis restoran keluarga dan area <em class="font-editorial text-lg text-ink">bokashi farm</em>, lokasi ini ideal untuk acara skala kecil hingga menengah yang mengutamakan kenyamanan dan nuansa alami.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+                <div class="event-photo"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80" alt="Keluarga dan teman berkumpul bersama" loading="lazy"></div>
+<article class="bg-white border border-hairline p-8 rounded-[2px] flex flex-col justify-between">
+          <div>
+            <span class="font-editorial text-2xl text-bronze italic block mb-4">01</span>
+            <h3 class="font-editorial text-2xl text-olive font-medium mb-3">Arisan &amp; Reuni</h3>
+            <p class="text-sm text-muted font-light leading-relaxed mb-6">
+              Pilihan meja rombongan dan area duduk luar ruang yang nyaman untuk kumpul keluarga besar, arisan bulanan, maupun temu kangen alumni.
+            </p>
+          </div>
+          <ul class="space-y-2.5 pt-5 border-t border-hairline text-xs text-ink">
+            <li class="flex items-start gap-2"><span class="text-bronze">&mdash;</span> Dukungan menu keluarga &amp; katering Sunda</li>
+            <li class="flex items-start gap-2"><span class="text-bronze">&mdash;</span> Tersedia menu anak, kopi, teh &amp; dessert</li>
+            <li class="flex items-start gap-2"><span class="text-bronze">&mdash;</span> Area parkir gratis untuk tamu rombongan</li>
+          </ul>
+        </article>
+
+        <!-- Card 2 -->
+                <div class="event-photo"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=900&q=80" alt="Suasana acara komunitas dan pameran" loading="lazy"></div>
+<article class="bg-white border border-hairline p-8 rounded-[2px] flex flex-col justify-between">
+          <div>
+            <span class="font-editorial text-2xl text-bronze italic block mb-4">02</span>
+            <h3 class="font-editorial text-2xl text-olive font-medium mb-3">Bazar &amp; Komunitas</h3>
+            <p class="text-sm text-muted font-light leading-relaxed mb-6">
+              Suasana kebun yang santai dan terbuka cocok untuk kegiatan komunitas, pameran produk lokal, workshop, atau bazar akhir pekan.
+            </p>
+          </div>
+          <ul class="space-y-2.5 pt-5 border-t border-hairline text-xs text-ink">
+            <li class="flex items-start gap-2"><span class="text-bronze">&mdash;</span> Area outdoor bernuansa tanaman obat &amp; farm</li>
+            <li class="flex items-start gap-2"><span class="text-bronze">&mdash;</span> Pengaturan tata letak meja &amp; booth fleksibel</li>
+            <li class="flex items-start gap-2"><span class="text-bronze">&mdash;</span> Akses mudah dari kawasan Kesiman &amp; Denpasar</li>
+          </ul>
+        </article>
+
+        <!-- Card 3 -->
+                <div class="event-photo"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="Dekorasi perayaan intim" loading="lazy"></div>
+<article class="bg-white border border-hairline p-8 rounded-[2px] flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-editorial text-2xl text-bronze italic">03</span>
+              <span class="text-[10px] uppercase tracking-[0.14em] text-bronze border border-bronze/40 px-2 py-0.5">By Request</span>
+            </div>
+            <h3 class="font-editorial text-2xl text-olive font-medium mb-3">Intimate Wedding &amp; Lamaran</h3>
+            <p class="text-sm text-muted font-light leading-relaxed mb-6">
+              Konsep perayaan intim dengan latar asri dan suasana hangat. Hubungi pengelola terlebih dahulu untuk penyesuaian kapasitas dan jadwal acara.
+            </p>
+          </div>
+          <ul class="space-y-2.5 pt-5 border-t border-hairline text-xs text-ink">
+            <li class="flex items-start gap-2"><span class="text-bronze">&mdash;</span> Suasana tenang, romantis, dan fotogenik</li>
+            <li class="flex items-start gap-2"><span class="text-bronze">&mdash;</span> Sajian halal (tanpa babi, lard, atau alkohol)</li>
+            <li class="flex items-start gap-2"><span class="text-bronze">&mdash;</span> Konsultasi khusus untuk dekorasi &amp; jam acara</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities -->
+  <section id="fasilitas" class="py-20 md:py-24 border-b border-hairline">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-12 gap-12">
+      <div class="md:col-span-5">
+        <p class="text-[11px] uppercase tracking-[0.2em] text-bronze mb-3">Fasilitas &amp; Suasana</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-olive font-medium mb-5">Daya Tarik Alami &amp; Layanan Dasar</h2>
+        <p class="text-sm sm:text-base text-muted font-light leading-relaxed">
+          Selain area duduk luar ruang yang nyaman, pengunjung dapat menikmati konsep <em class="font-editorial text-lg text-ink">bokashi farm</em> dengan koleksi tanaman obat dan produk Pak Oles yang memberi karakter khas pada setiap acara.
+        </p>
+      </div>
+      <div class="md:col-span-7 grid sm:grid-cols-2 gap-x-8 gap-y-6">
+        <div class="pb-5 border-b border-hairline">
+          <h3 class="text-sm font-medium text-olive mb-1.5">Area Duduk Outdoor</h3>
+          <p class="text-xs text-muted leading-relaxed">Ruang terbuka bernuansa santai, sejuk, dan ramah untuk rombongan maupun keluarga.</p>
+        </div>
+        <div class="pb-5 border-b border-hairline">
+          <h3 class="text-sm font-medium text-olive mb-1.5">Katering &amp; Table Service</h3>
+          <p class="text-xs text-muted leading-relaxed">Tersedia sajian khas Sunda, menu anak, kopi, teh, dessert, serta layanan reservasi meja.</p>
+        </div>
+        <div class="pb-5 border-b border-hairline">
+          <h3 class="text-sm font-medium text-olive mb-1.5">Sajian Halal</h3>
+          <p class="text-xs text-muted leading-relaxed">Menu disajikan tanpa babi, tanpa lemak babi (lard), dan tanpa alkohol.</p>
+        </div>
+        <div class="pb-5 border-b border-hairline">
+          <h3 class="text-sm font-medium text-olive mb-1.5">Parkir Gratis &amp; Toilet</h3>
+          <p class="text-xs text-muted leading-relaxed">Tersedia area parkir gratis di lokasi maupun pinggir jalan serta fasilitas toilet untuk tamu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-20 md:py-24 border-b border-hairline bg-stoneLight/50">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="mb-12">
+        <p class="text-[11px] uppercase tracking-[0.2em] text-bronze mb-3">Pertanyaan Umum</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-olive font-medium">Hal yang Perlu Dikonfirmasi Sebelum Acara</h2>
+      </div>
+
+      <div class="divide-y divide-hairline border-t border-b border-hairline">
+        <div class="faq-item py-5">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between text-left gap-4">
+            <span class="text-sm sm:text-base font-medium text-olive">Bagaimana sistem biaya sewa venue dan pembayaran DP?</span>
+            <span class="faq-icon text-xl font-light text-bronze transition-transform duration-300">+</span>
+          </button>
+          <div class="faq-content">
+            <p class="pt-3 text-sm text-muted font-light leading-relaxed">
+              Karena skema sewa ruang murni vs <em>minimum spend</em> F&amp;B dapat menyesuaikan jenis acara, silakan konfirmasi langsung ke pengelola. Sebagai catatan, operasional harian menggunakan pembayaran tunai; untuk DP acara besar, pastikan metode pembayaran non-tunai atau invoice saat berkonsultasi.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item py-5">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between text-left gap-4">
+            <span class="text-sm sm:text-base font-medium text-olive">Apakah acara bisa berlangsung melewati jam operasional (19.00)?</span>
+            <span class="faq-icon text-xl font-light text-bronze transition-transform duration-300">+</span>
+          </button>
+          <div class="faq-content">
+            <p class="pt-3 text-sm text-muted font-light leading-relaxed">
+              Jam operasional reguler adalah Senin&ndash;Minggu pukul 10.00&ndash;19.00 WITA. Jika acara Anda direncanakan berlangsung pada malam hari atau memerlukan waktu persiapan tambahan, mohon diskusikan izin perpanjangan jam langsung melalui WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item py-5">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between text-left gap-4">
+            <span class="text-sm sm:text-base font-medium text-olive">Apakah diperbolehkan membawa vendor dekorasi atau sound system luar?</span>
+            <span class="faq-icon text-xl font-light text-bronze transition-transform duration-300">+</span>
+          </button>
+          <div class="faq-content">
+            <p class="pt-3 text-sm text-muted font-light leading-relaxed">
+              Penggunaan vendor dekorasi, WO, <em>sound system</em>, serta kebutuhan daya listrik tambahan belum tercantum secara baku dan perlu dikonfirmasi terlebih dahulu agar selaras dengan kapasitas teknis area farm.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Form -->
+  <section id="reservasi" class="py-20 md:py-24">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-start">
+      <div class="md:col-span-5">
+        <p class="text-[11px] uppercase tracking-[0.2em] text-bronze mb-3">Reservasi &amp; Konsultasi</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-olive font-medium mb-4">Cek Ketersediaan Tanggal via WhatsApp</h2>
+        <p class="text-sm text-muted font-light leading-relaxed mb-6">
+          Isi rincian singkat rencana acara Anda di samping. Sistem akan menyusun pesan otomatis dan mengarahkan Anda langsung ke WhatsApp resmi pengelola di <strong class="text-ink font-medium">0812-3966-2495</strong>.
+        </p>
+        <div class="text-xs text-muted space-y-1.5 pt-4 border-t border-hairline">
+          <p><strong class="text-ink">Lokasi:</strong> Jl. Waribang No.27X, Kesiman, Denpasar Timur</p>
+          <p><strong class="text-ink">Jam Layanan:</strong> Setiap hari, 10.00 &ndash; 19.00 WITA</p>
+        </div>
+      </div>
+
+      <div class="md:col-span-7 bg-white border border-hairline p-8 rounded-[2px]">
+        <form id="bookingForm" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="nama" class="block text-[11px] uppercase tracking-[0.14em] text-muted mb-2">Nama Lengkap *</label>
+              <input type="text" id="nama" required placeholder="Contoh: Rina Sari" class="w-full px-4 py-3 text-sm bg-alabaster border border-hairline focus:border-olive focus:outline-none rounded-[2px]" />
+            </div>
+            <div>
+              <label for="jenisAcara" class="block text-[11px] uppercase tracking-[0.14em] text-muted mb-2">Jenis Acara *</label>
+              <select id="jenisAcara" required class="w-full px-4 py-3 text-sm bg-alabaster border border-hairline focus:border-olive focus:outline-none rounded-[2px]">
+                <option value="Arisan / Reuni">Arisan / Reuni</option>
+                <option value="Bazar / Komunitas">Bazar / Komunitas</option>
+                <option value="Intimate Wedding / Lamaran">Intimate Wedding / Lamaran</option>
+                <option value="Gathering Keluarga / Kantor">Gathering Keluarga / Kantor</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="tanggal" class="block text-[11px] uppercase tracking-[0.14em] text-muted mb-2">Rencana Tanggal *</label>
+              <input type="date" id="tanggal" required class="w-full px-4 py-3 text-sm bg-alabaster border border-hairline focus:border-olive focus:outline-none rounded-[2px]" />
+            </div>
+            <div>
+              <label for="jumlahTamu" class="block text-[11px] uppercase tracking-[0.14em] text-muted mb-2">Estimasi Jumlah Tamu *</label>
+              <input type="number" id="jumlahTamu" required min="1" placeholder="Contoh: 40" class="w-full px-4 py-3 text-sm bg-alabaster border border-hairline focus:border-olive focus:outline-none rounded-[2px]" />
+            </div>
+          </div>
+
+          <div>
+            <label for="catatan" class="block text-[11px] uppercase tracking-[0.14em] text-muted mb-2">Catatan Tambahan (Opsional)</label>
+            <textarea id="catatan" rows="3" placeholder="Kebutuhan katering, jam mulai/selesai, atau pertanyaan seputar area outdoor..." class="w-full px-4 py-3 text-sm bg-alabaster border border-hairline focus:border-olive focus:outline-none rounded-[2px]"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 bg-olive text-alabaster text-xs uppercase tracking-[0.18em] hover:bg-oliveDark transition-colors rounded-[2px]">
+            Kirim Pesan ke WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-hairline py-10 bg-stoneLight/40">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <div>
+        <span class="font-editorial text-lg text-olive mr-2">Warung Sunda Kang Zanger Bokashi Farm</span>
+        <span>&copy; 2026. All rights reserved.</span>
+      </div>
+      <div>Denpasar Timur, Bali &bull; Telp/WA: 0812-3966-2495</div>
+    </div>
+  </footer>
+
+  <script>
+
+    // Mobile navigation
+    const mobileMenuButton = document.getElementById('mobileMenuButton');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileMenuButton && mobileMenu) {
+      mobileMenuButton.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden', isOpen);
+        mobileMenuButton.setAttribute('aria-expanded', String(!isOpen));
+        mobileMenuButton.textContent = isOpen ? '☰' : '×';
+      });
+      mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuButton.setAttribute('aria-expanded', 'false');
+        mobileMenuButton.textContent = '☰';
+      }));
+    }
+
+    // Prevent selecting a date in the past.
+    const dateInput = document.getElementById('tanggal');
+    if (dateInput) {
+      const today = new Date();
+      const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+      dateInput.min = localToday;
+    }
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-trigger').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isActive = item.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
+        if (!isActive) item.classList.add('active');
+      });
+    });
+
+    // WhatsApp Booking Form
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nama = document.getElementById('nama').value.trim();
+      const jenis = document.getElementById('jenisAcara').value;
+      const tanggal = document.getElementById('tanggal').value;
+      const tamu = document.getElementById('jumlahTamu').value;
+      const catatan = document.getElementById('catatan').value.trim();
+
+      let pesan = `Halo Warung Sunda Kang Zanger Bokashi Farm,
+`;
+      pesan += `Saya *${nama}* ingin menanyakan ketersediaan venue untuk acara:
+
+`;
+      pesan += `- Jenis Acara: ${jenis}
+`;
+      pesan += `- Rencana Tanggal: ${tanggal}
+`;
+      pesan += `- Estimasi Tamu: ${tamu} orang
+`;
+      if (catatan) {
+        pesan += `- Catatan: ${catatan}
+`;
+      }
+      pesan += `
+Mohon informasi skema biaya dan ketersediaan tempatnya. Terima kasih.`;
+
+      const waNumber = '6281239662495';
+      const url = `https://wa.me/${waNumber}?text=${encodeURIComponent(pesan)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
