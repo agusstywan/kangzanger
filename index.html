@@ -14,14 +14,14 @@
       theme: {
         extend: {
           colors: {
-            alabaster: '#FBF9F5',
-            stoneLight: '#F3EFE8',
-            olive: '#263228',
-            oliveDark: '#1C251D',
-            bronze: '#9A6B4C',
-            hairline: '#E5DFD3',
-            ink: '#2A2A28',
-            muted: '#66635B'
+            alabaster: '#F6F3EA',
+            stoneLight: '#E8E9DE',
+            olive: '#25483D',
+            oliveDark: '#17362E',
+            bronze: '#B58A5A',
+            hairline: '#D8D9CC',
+            ink: '#26352F',
+            muted: '#70796F'
           },
           fontFamily: {
             serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
@@ -33,8 +33,8 @@
   </script>
   <style>
     body {
-      background-color: #FBF9F5;
-      color: #2A2A28;
+      background-color: #F8F5EC;
+      color: #26332D;
       font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
     }
     .font-editorial {
@@ -59,36 +59,36 @@
     body { letter-spacing: -0.012em; }
     a, button, input, select, textarea { -webkit-tap-highlight-color: transparent; }
     a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
-      outline: 2px solid #9A6B4C; outline-offset: 3px;
+      outline: 2px solid #C16E4B; outline-offset: 3px;
     }
-    header { box-shadow: 0 4px 18px rgba(38,50,40,.035); }
+    header { box-shadow: 0 4px 18px rgba(36,70,56,.035); }
     .hero-photo { position: relative; height: clamp(230px, 31vw, 360px); }
     .hero-photo img { transition: transform .8s ease; }
     .hero-photo:hover img { transform: scale(1.025); }
     .hero-photo-caption {
       position: absolute; left: 16px; bottom: 16px;
-      padding: 9px 12px; color: #fff; background: rgba(28,37,29,.72);
+      padding: 9px 12px; color: #fff; background: rgba(23,54,41,.82);
       font-size: 9px; letter-spacing: .16em; text-transform: uppercase;
       backdrop-filter: blur(8px);
     }
-    .hero-photo.image-fallback { background: linear-gradient(135deg,#d9dfd2,#aebba8); }
-    .hero-photo.image-fallback::after { content: "BOKASHI FARM · DENPASAR"; position:absolute; inset:0; display:grid; place-items:center; color:#263228; font: 600 12px 'Plus Jakarta Sans'; letter-spacing:.2em; }
+    .hero-photo.image-fallback { background: linear-gradient(135deg,#dfe8d9,#b7c8b4); }
+    .hero-photo.image-fallback::after { content: "BOKASHI FARM · DENPASAR"; position:absolute; inset:0; display:grid; place-items:center; color:#244638; font: 600 12px 'Plus Jakarta Sans'; letter-spacing:.2em; }
     .event-photo { height: 190px; overflow: hidden; margin: -2rem -2rem 1.8rem; background: #e9e5dc; }
     .event-photo img { width:100%; height:100%; object-fit:cover; transition:transform .6s ease; }
     article:hover .event-photo img { transform:scale(1.035); }
     #acara article { padding-top: 2rem; transition: transform .25s ease, box-shadow .25s ease; }
-    #acara article:hover { transform: translateY(-4px); box-shadow: 0 16px 38px rgba(38,50,40,.07); }
+    #acara article:hover { transform: translateY(-4px); box-shadow: 0 16px 38px rgba(36,70,56,.07); }
     #fasilitas h3::before { content:""; display:inline-block; width:18px; height:1px; margin:0 10px 4px 0; background:#9A6B4C; }
-    #reservasi form { box-shadow: 0 14px 40px rgba(38,50,40,.045); }
+    #reservasi form { box-shadow: 0 14px 40px rgba(36,70,56,.045); }
     #reservasi input, #reservasi select, #reservasi textarea { transition:border-color .2s, box-shadow .2s; }
-    #reservasi input:focus, #reservasi select:focus, #reservasi textarea:focus { border-color:#263228; box-shadow:0 0 0 3px rgba(38,50,40,.07); }
+    #reservasi input:focus, #reservasi select:focus, #reservasi textarea:focus { border-color:#244638; box-shadow:0 0 0 3px rgba(36,70,56,.07); }
     .faq-item { transition:background .2s; }
     .faq-item.active { background:rgba(255,255,255,.55); padding-left:12px; padding-right:12px; }
     .faq-content { max-height:0; overflow:hidden; transition:max-height .35s ease; }
     .faq-item.active .faq-content { max-height:320px; }
     .faq-item.active .faq-icon { transform:rotate(45deg); }
     .mobile-menu-link { padding: 5px 0; }
-    footer { background:#f1eee7; }
+    footer { background:#e9eee4; }
     @media (max-width: 767px) {
       .hero-photo { height:250px; }
       #acara article { padding:1.5rem; }
@@ -97,6 +97,193 @@
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; }
+    }
+  </style>
+
+
+  <style>
+    /* Warm botanical palette: forest green, sage, clay and soft ivory */
+    body { background:#F8F5EC; color:#26332D; }
+    header { background:rgba(248,245,236,.96); border-color:#DCDCCF; }
+    .hero-photo { border-color:#D4DCCF; box-shadow:0 18px 48px rgba(36,70,56,.10); }
+    .hero-photo-caption { background:rgba(23,54,41,.86); }
+    #top { background:linear-gradient(112deg,#F8F5EC 0%,#F8F5EC 56%,#E9EEE4 100%); }
+    #acara { background:#E9EEE4; }
+    #acara article, #reservasi > div > div:last-child { border-color:#D5DCCF; }
+    #acara article { background:#FBFAF6; }
+    #fasilitas { background:#F8F5EC; }
+    #faq { background:#E9EEE4; }
+    #reservasi { background:#F3F0E7; }
+    #reservasi form { background:#FBFAF6; border-color:#D5DCCF; }
+    .gallery-section { background:#244638; color:#F8F5EC; }
+    .gallery-section h2 { color:#F8F5EC; }
+    .gallery-section .gallery-heading > p, .gallery-section .gallery-heading .text-muted { color:#D5DED4; }
+    .gallery-grid { display:grid; grid-template-columns:1.35fr 1fr 1fr; grid-template-rows:220px 220px; gap:14px; }
+    .gallery-item { position:relative; min-width:0; overflow:hidden; background:#3A594A; }
+    .gallery-item-main { grid-row:span 2; }
+    .gallery-item img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .65s ease, filter .4s ease; filter:saturate(.88); }
+    .gallery-item:hover img { transform:scale(1.045); filter:saturate(1.05); }
+    .gallery-item::after { content:""; position:absolute; inset:35% 0 0; background:linear-gradient(transparent,rgba(13,35,25,.78)); pointer-events:none; }
+    .gallery-item figcaption { position:absolute; z-index:1; left:18px; right:14px; bottom:16px; color:#fff; font-size:12px; letter-spacing:.02em; }
+    .gallery-item figcaption span { display:inline-block; margin-right:8px; color:#E8B18D; font-size:10px; letter-spacing:.14em; }
+    .gallery-note { margin-top:18px; color:#D5DED4; font-size:10px; line-height:1.7; letter-spacing:.025em; }
+    footer { background:#E2E9DE; border-color:#CFD9CE; }
+    .faq-item.active { background:rgba(255,255,255,.52); }
+    #reservasi button[type=submit] { background:#244638; }
+    #reservasi button[type=submit]:hover { background:#173629; }
+    @media (max-width:767px) {
+      .gallery-grid { grid-template-columns:1fr 1fr; grid-template-rows:190px 150px 150px; gap:9px; }
+      .gallery-item-main { grid-column:span 2; grid-row:auto; }
+      .gallery-item figcaption { left:11px; bottom:11px; font-size:10px; }
+      .gallery-note { font-size:9px; }
+      #top { background:#F8F5EC; }
+    }
+  </style>
+
+
+  <style>
+    /* Basundari-inspired direction: quiet luxury, botanical neutrals, editorial spacing */
+    :root {
+      --cream: #F6F3EA;
+      --paper: #FBFAF5;
+      --sage: #E8E9DE;
+      --deep: #25483D;
+      --deepest: #17362E;
+      --gold: #B58A5A;
+      --line: #D8D9CC;
+      --body: #26352F;
+      --soft: #70796F;
+    }
+    body { background:var(--cream); color:var(--body); }
+    header { background:rgba(246,243,234,.94)!important; border-color:var(--line)!important; box-shadow:0 3px 24px rgba(29,54,44,.045)!important; }
+    header a, header nav { color:var(--deep); }
+    header a:hover { color:var(--gold); }
+    #top { background:var(--cream); border-color:var(--line); position:relative; overflow:hidden; }
+    #top::before { content:""; position:absolute; width:420px; height:420px; border:1px solid rgba(181,138,90,.16); border-radius:50%; right:-190px; top:-190px; pointer-events:none; }
+    #top > div { position:relative; z-index:1; padding-top:5.5rem; padding-bottom:5.5rem; }
+    #top h1 { color:var(--deep); font-size:clamp(2.8rem,5.4vw,5rem); line-height:1.01; letter-spacing:-.035em; max-width:760px; }
+    #top > div > div:first-child > p:first-child { color:var(--gold); letter-spacing:.24em; }
+    #top .hero-photo { height:clamp(390px,44vw,550px); border:0; border-radius:48% 48% 3px 3px; overflow:hidden; box-shadow:0 22px 55px rgba(31,62,49,.14); }
+    #top .hero-photo img { filter:saturate(.78) contrast(.98); }
+    #top .hero-photo-caption { left:50%; transform:translateX(-50%); bottom:22px; white-space:nowrap; border:1px solid rgba(255,255,255,.25); background:rgba(24,54,44,.78); letter-spacing:.19em; }
+    #top .hero-photo.image-fallback { border-radius:48% 48% 3px 3px; }
+    #top .bg-white { background:transparent!important; border:0!important; border-top:1px solid var(--line)!important; border-radius:0!important; padding:1.4rem .2rem .2rem!important; }
+    #top .bg-white > p { border-color:var(--line)!important; }
+    #top a[href="#reservasi"] { background:var(--deep); border-radius:0; letter-spacing:.17em; }
+    #top a[href="#reservasi"]:hover { background:var(--deepest); }
+    #top a[href="#acara"] { background:transparent; border-color:var(--deep); border-radius:0; }
+    #acara { background:var(--paper)!important; }
+    #acara > div > div:first-child { max-width:700px; margin-bottom:3.5rem; }
+    #acara article { background:#F6F3EA!important; border:1px solid var(--line)!important; border-radius:2px!important; padding:1.5rem!important; box-shadow:none!important; }
+    #acara article:hover { box-shadow:0 18px 42px rgba(35,65,52,.08)!important; }
+    #acara .event-photo { height:230px; margin:-1.5rem -1.5rem 1.6rem!important; background:var(--sage); }
+    #acara .event-photo img { filter:saturate(.76); }
+    #acara h2, #fasilitas h2, #faq h2, #reservasi h2 { color:var(--deep)!important; }
+    #acara article h3, #faq .faq-trigger span:first-child { color:var(--deep)!important; }
+    #fasilitas { background:var(--sage)!important; }
+    #fasilitas > div { align-items:center; }
+    #fasilitas h3 { color:var(--deep)!important; font-family:'Cormorant Garamond',Georgia,serif; font-size:1.35rem; font-weight:600; }
+    #fasilitas h3::before { background:var(--gold)!important; }
+    #galeri { background:var(--cream)!important; color:var(--body)!important; }
+    #galeri h2 { color:var(--deep)!important; }
+    #galeri .gallery-heading > p:last-child { color:var(--soft)!important; }
+    #galeri .gallery-grid { grid-template-columns:1.3fr 1fr 1fr; grid-template-rows:250px 250px; gap:12px; }
+    #galeri .gallery-item { background:var(--sage); }
+    #galeri .gallery-item:first-child { border-radius:160px 160px 2px 2px; }
+    #galeri .gallery-item img { filter:saturate(.76) brightness(.96); }
+    #galeri .gallery-item::after { background:linear-gradient(transparent,rgba(18,42,33,.72)); }
+    #galeri .gallery-item figcaption span { color:#E7C99F; }
+    #galeri .gallery-note { color:var(--soft); }
+    #faq { background:var(--paper)!important; }
+    #faq .faq-item.active { background:rgba(232,233,222,.55)!important; }
+    #reservasi { background:var(--sage)!important; }
+    #reservasi > div > div:last-child { background:var(--paper)!important; border:1px solid var(--line)!important; border-radius:2px!important; }
+    #reservasi form { box-shadow:none!important; }
+    #reservasi input, #reservasi select, #reservasi textarea { background:var(--cream)!important; border-color:var(--line)!important; border-radius:1px!important; }
+    #reservasi input:focus, #reservasi select:focus, #reservasi textarea:focus { border-color:var(--deep)!important; box-shadow:0 0 0 3px rgba(37,72,61,.08)!important; }
+    #reservasi button[type=submit] { background:var(--deep)!important; border-radius:0!important; }
+    #reservasi button[type=submit]:hover { background:var(--deepest)!important; }
+    footer { background:var(--deepest)!important; border-color:var(--deepest)!important; color:#E5E7DC!important; }
+    footer .text-muted, footer .text-olive { color:#E5E7DC!important; }
+    .text-bronze { color:var(--gold)!important; }
+    .border-hairline { border-color:var(--line)!important; }
+    @media (max-width:767px) {
+      #top > div { padding-top:3.5rem; padding-bottom:3.5rem; gap:2.3rem; }
+      #top h1 { font-size:clamp(2.65rem,12vw,3.7rem); }
+      #top .hero-photo { height:360px; max-width:330px; margin:0 auto; }
+      #top .hero-photo-caption { font-size:8px; }
+      #acara .event-photo { height:205px; }
+      #galeri .gallery-grid { grid-template-columns:1fr 1fr; grid-template-rows:210px 155px 155px; gap:9px; }
+      #galeri .gallery-item:first-child { grid-column:span 2; grid-row:auto; border-radius:120px 120px 2px 2px; }
+      #galeri .gallery-item figcaption { left:12px; bottom:12px; }
+    }
+  </style>
+
+
+  <style>
+    /* Palette inspired by DapurDekat reference: fresh green, soft mint, warm produce accent */
+    :root {
+      --cream: #F2F7F1;
+      --paper: #FFFFFF;
+      --sage: #E7F1E7;
+      --deep: #23764B;
+      --deepest: #173D2B;
+      --gold: #E6A044;
+      --line: #DCE7DC;
+      --body: #263B30;
+      --soft: #77857A;
+    }
+    body { background:#F2F7F1!important; color:#263B30!important; }
+    header { background:rgba(255,255,255,.97)!important; border-color:#E2E9E2!important; }
+    header a, header nav { color:#23764B; }
+    header a:hover { color:#E6A044; }
+    #top { background:#F1F7F0!important; }
+    #top h1 { color:#173D2B!important; }
+    #top > div > div:first-child > p:first-child { color:#23764B!important; }
+    #top .hero-photo { box-shadow:0 18px 45px rgba(35,118,75,.12)!important; }
+    #top .hero-photo-caption { background:rgba(23,61,43,.84)!important; }
+    #top a[href="#reservasi"] { background:#23764B!important; color:#fff!important; border-radius:12px!important; letter-spacing:.02em!important; }
+    #top a[href="#reservasi"]:hover { background:#173D2B!important; }
+    #top a[href="#acara"] { color:#23764B!important; border-color:#23764B!important; border-radius:12px!important; }
+    #acara { background:#F8FAF7!important; }
+    #acara article { background:#FFFFFF!important; border-color:#E0E9E0!important; border-radius:18px!important; }
+    #acara article:hover { box-shadow:0 16px 36px rgba(35,118,75,.09)!important; }
+    #acara .event-photo { background:#E7F1E7!important; }
+    #acara h2, #fasilitas h2, #faq h2, #reservasi h2 { color:#173D2B!important; }
+    #acara article h3, #faq .faq-trigger span:first-child { color:#23764B!important; }
+    #fasilitas { background:#E7F1E7!important; }
+    #fasilitas h3::before { background:#E6A044!important; }
+    #galeri { background:#F2F7F1!important; color:#263B30!important; }
+    #galeri h2 { color:#173D2B!important; }
+    #galeri .gallery-item { background:#DDEBDD!important; border-radius:16px!important; }
+    #galeri .gallery-item:first-child { border-radius:100px 100px 16px 16px!important; }
+    #galeri .gallery-item::after { background:linear-gradient(transparent,rgba(17,55,35,.72))!important; }
+    #galeri .gallery-item figcaption span { color:#F2B65E!important; }
+    #galeri .gallery-note { color:#77857A!important; }
+    #faq { background:#FFFFFF!important; }
+    #faq .faq-item.active { background:#E7F1E7!important; }
+    #reservasi { background:#E7F1E7!important; }
+    #reservasi > div > div:last-child { background:#FFFFFF!important; border-color:#DCE7DC!important; border-radius:18px!important; }
+    #reservasi input, #reservasi select, #reservasi textarea { background:#F7FAF6!important; border-color:#DCE7DC!important; border-radius:10px!important; }
+    #reservasi input:focus, #reservasi select:focus, #reservasi textarea:focus { border-color:#23764B!important; box-shadow:0 0 0 3px rgba(35,118,75,.10)!important; }
+    #reservasi button[type=submit] { background:#23764B!important; border-radius:12px!important; }
+    #reservasi button[type=submit]:hover { background:#173D2B!important; }
+    footer { background:#173D2B!important; border-color:#173D2B!important; color:#E9F2E9!important; }
+    footer .text-muted, footer .text-olive { color:#D5E5D7!important; }
+    .text-bronze { color:#D58B32!important; }
+    .border-hairline { border-color:#DCE7DC!important; }
+    .bg-olive { background-color:#23764B!important; }
+    .hover\:bg-oliveDark:hover { background-color:#173D2B!important; }
+    .text-olive { color:#23764B!important; }
+    .text-oliveDark { color:#173D2B!important; }
+    .text-bronze { color:#D58B32!important; }
+    .bg-alabaster { background-color:#F2F7F1!important; }
+    .border-hairline { border-color:#DCE7DC!important; }
+    @media (max-width:767px) {
+      #top { background:#F1F7F0!important; }
+      #top > div { padding-top:3.25rem; padding-bottom:3.25rem; }
+      #top .hero-photo { border-radius:24px!important; height:320px!important; }
+      #galeri .gallery-item:first-child { border-radius:70px 70px 14px 14px!important; }
     }
   </style>
 
@@ -113,6 +300,7 @@
       <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-[0.16em] text-ink">
         <a href="#acara" class="hover:text-bronze transition-colors">Jenis Acara</a>
         <a href="#fasilitas" class="hover:text-bronze transition-colors">Fasilitas</a>
+        <a href="#galeri" class="hover:text-bronze transition-colors">Galeri</a>
         <a href="#faq" class="hover:text-bronze transition-colors">FAQ</a>
         <a href="#reservasi" class="px-5 py-2.5 bg-olive text-alabaster hover:bg-oliveDark transition-colors rounded-[2px]">Cek Jadwal</a>
       </nav>
@@ -125,6 +313,7 @@
       <nav class="flex flex-col gap-4 text-xs uppercase tracking-[0.14em] text-olive">
         <a href="#acara" class="mobile-menu-link">Jenis Acara</a>
         <a href="#fasilitas" class="mobile-menu-link">Fasilitas</a>
+        <a href="#galeri" class="mobile-menu-link">Galeri</a>
         <a href="#faq" class="mobile-menu-link">FAQ</a>
         <a href="#reservasi" class="mobile-menu-link">Reservasi</a>
       </nav>
@@ -202,8 +391,8 @@
 
       <div class="grid md:grid-cols-3 gap-6">
         <!-- Card 1 -->
-                <div class="event-photo"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80" alt="Keluarga dan teman berkumpul bersama" loading="lazy"></div>
-<article class="bg-white border border-hairline p-8 rounded-[2px] flex flex-col justify-between">
+                <article class="bg-white border border-hairline p-8 rounded-[2px] flex flex-col justify-between">
+          <div class="event-photo"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80" alt="Keluarga dan teman berkumpul bersama" loading="lazy"></div>
           <div>
             <span class="font-editorial text-2xl text-bronze italic block mb-4">01</span>
             <h3 class="font-editorial text-2xl text-olive font-medium mb-3">Arisan &amp; Reuni</h3>
@@ -219,8 +408,8 @@
         </article>
 
         <!-- Card 2 -->
-                <div class="event-photo"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=900&q=80" alt="Suasana acara komunitas dan pameran" loading="lazy"></div>
-<article class="bg-white border border-hairline p-8 rounded-[2px] flex flex-col justify-between">
+                <article class="bg-white border border-hairline p-8 rounded-[2px] flex flex-col justify-between">
+          <div class="event-photo"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=900&q=80" alt="Suasana acara komunitas dan pameran" loading="lazy"></div>
           <div>
             <span class="font-editorial text-2xl text-bronze italic block mb-4">02</span>
             <h3 class="font-editorial text-2xl text-olive font-medium mb-3">Bazar &amp; Komunitas</h3>
@@ -236,8 +425,8 @@
         </article>
 
         <!-- Card 3 -->
-                <div class="event-photo"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="Dekorasi perayaan intim" loading="lazy"></div>
-<article class="bg-white border border-hairline p-8 rounded-[2px] flex flex-col justify-between">
+                <article class="bg-white border border-hairline p-8 rounded-[2px] flex flex-col justify-between">
+          <div class="event-photo"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="Dekorasi perayaan intim" loading="lazy"></div>
           <div>
             <div class="flex items-center justify-between mb-4">
               <span class="font-editorial text-2xl text-bronze italic">03</span>
@@ -286,6 +475,44 @@
           <p class="text-xs text-muted leading-relaxed">Tersedia area parkir gratis di lokasi maupun pinggir jalan serta fasilitas toilet untuk tamu.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+
+  <!-- Gallery -->
+  <section id="galeri" class="gallery-section py-20 md:py-24 border-b border-hairline">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="gallery-heading flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-10">
+        <div class="max-w-2xl">
+          <p class="text-[11px] uppercase tracking-[0.2em] text-bronze mb-3">Galeri Suasana</p>
+          <h2 class="font-editorial text-3xl sm:text-4xl md:text-5xl text-olive font-medium leading-tight">Ruang untuk momen yang berkesan.</h2>
+        </div>
+        <p class="text-sm text-muted leading-relaxed max-w-sm">Lihat inspirasi suasana area, jamuan, dan perayaan yang dapat disesuaikan dengan kebutuhan acara Anda.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item gallery-item-main">
+          <img src="https://images.unsplash.com/photo-1449158743715-0a90adaa1e3d?auto=format&fit=crop&w=1200&q=85" alt="Inspirasi area outdoor hijau untuk acara" loading="lazy">
+          <figcaption><span>01</span> Area outdoor &amp; kebun</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=85" alt="Inspirasi gathering keluarga dan komunitas" loading="lazy">
+          <figcaption><span>02</span> Gathering bersama</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85" alt="Inspirasi dekorasi perayaan intim" loading="lazy">
+          <figcaption><span>03</span> Perayaan intim</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=900&q=85" alt="Inspirasi kegiatan bazar dan acara komunitas" loading="lazy">
+          <figcaption><span>04</span> Acara komunitas</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=85" alt="Inspirasi jamuan dan penataan meja acara" loading="lazy">
+          <figcaption><span>05</span> Jamuan &amp; table setting</figcaption>
+        </figure>
+      </div>
+      <p class="gallery-note">Catatan: foto saat ini merupakan visual referensi. Untuk galeri dokumentasi yang autentik, ganti dengan foto asli fasilitas dan acara di Bokashi Farm.</p>
     </div>
   </section>
 
